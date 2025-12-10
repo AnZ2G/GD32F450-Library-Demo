@@ -7,6 +7,14 @@
 *.js linguist-language=JavaScript
 *.md linguist-language=Markdown
 
+*.htm linguist-generated=true
+*.html linguist-generated=true
+
+**/*.c linguist-language=C
+**/*.h linguist-language=C
+**/*.s linguist-language=Assembly
+
+
 # Ignore build artifacts and docs for language stats
 Docs/* linguist-documentation=true
 PCB/* linguist-generated=true
